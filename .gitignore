@@ -1,0 +1,45 @@
+# Local OS and editor state
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build products and local working folders
+/releases/
+/work/
+/outputs/
+/tests/.results/
+desktop/.package.*/
+*.app/
+*.dmg
+*.zip
+*.tar
+*.tar.gz
+*.log
+
+# Local settings, credentials and personal save exports
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+*.mobileprovision
+**/secrets.json
+**/credentials.json
+*.save
+*.sav
+*-save.json
+duskbell-save-*.json
+WebGameStorageV1*
+
+# Optional local tooling
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc

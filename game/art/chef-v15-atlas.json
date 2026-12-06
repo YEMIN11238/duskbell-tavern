@@ -1,0 +1,438 @@
+{
+  "asset": "chef-v15-atlas.png",
+  "tool": "built-in image_gen",
+  "source": "generated_images/exec-d46fdffe-40cd-4641-9911-25184976470e.png",
+  "width": 1254,
+  "height": 1254,
+  "columns": 4,
+  "rows": 4,
+  "cellWidth": 313.5,
+  "cellHeight": 313.5,
+  "alpha": true,
+  "alphaZeroPixels": 1102242,
+  "alphaBBoxThreshold": 15,
+  "referenceWorldHeight": 136,
+  "promptFile": "chef-v15-atlas.prompt.txt",
+  "references": [
+    "codex-clipboard-12828313-cbea-4913-a611-1c4e221f4f0e.png",
+    "codex-clipboard-36cc7f16-7d47-446e-9db4-7e4c1e1b6f1b.png",
+    "art/hunter-v12/idle.png",
+    "art/hunter-v12/run1.png",
+    "art/hunter-v12/run3.png"
+  ],
+  "anchorNote": "Keep each cell's horizontal center as pelvis/body anchor. Align alpha-bbox bottom to world feet. Do not use alpha-bbox horizontal center because carrying hands extend to the right.",
+  "handAnchorNormalized": [
+    0.73,
+    0.53
+  ],
+  "handAnchorNote": "Approximate top-of-palm plate anchor for carry frames; no tray or food painted into atlas. Mirror x when facing left. Engine may fine-tune by eye.",
+  "states": {
+    "idleRight": 0,
+    "walkRight": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "carryWalkRight": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "idleFront": 13,
+    "idleBack": 14,
+    "carryIdleRight": 15
+  },
+  "frames": [
+    {
+      "index": 0,
+      "label": "idle-right",
+      "rect": [
+        0,
+        0,
+        313,
+        313
+      ],
+      "alphaBBox": [
+        85,
+        11,
+        152,
+        292
+      ],
+      "footAnchor": [
+        156.5,
+        303
+      ],
+      "handAnchor": [
+        228.48999999999998,
+        165.89000000000001
+      ]
+    },
+    {
+      "index": 1,
+      "label": "walk-right-1",
+      "rect": [
+        313,
+        0,
+        314,
+        313
+      ],
+      "alphaBBox": [
+        72,
+        13,
+        179,
+        290
+      ],
+      "footAnchor": [
+        157,
+        303
+      ],
+      "handAnchor": [
+        229.22,
+        165.89000000000001
+      ]
+    },
+    {
+      "index": 2,
+      "label": "walk-right-2",
+      "rect": [
+        627,
+        0,
+        313,
+        313
+      ],
+      "alphaBBox": [
+        85,
+        14,
+        135,
+        289
+      ],
+      "footAnchor": [
+        156.5,
+        303
+      ],
+      "handAnchor": [
+        228.48999999999998,
+        165.89000000000001
+      ]
+    },
+    {
+      "index": 3,
+      "label": "walk-right-3",
+      "rect": [
+        940,
+        0,
+        314,
+        313
+      ],
+      "alphaBBox": [
+        67,
+        13,
+        186,
+        290
+      ],
+      "footAnchor": [
+        157,
+        303
+      ],
+      "handAnchor": [
+        229.22,
+        165.89000000000001
+      ]
+    },
+    {
+      "index": 4,
+      "label": "walk-right-4",
+      "rect": [
+        0,
+        313,
+        313,
+        314
+      ],
+      "alphaBBox": [
+        75,
+        14,
+        176,
+        288
+      ],
+      "footAnchor": [
+        156.5,
+        302
+      ],
+      "handAnchor": [
+        228.48999999999998,
+        166.42000000000002
+      ]
+    },
+    {
+      "index": 5,
+      "label": "walk-right-5",
+      "rect": [
+        313,
+        313,
+        314,
+        314
+      ],
+      "alphaBBox": [
+        95,
+        13,
+        123,
+        289
+      ],
+      "footAnchor": [
+        157,
+        302
+      ],
+      "handAnchor": [
+        229.22,
+        166.42000000000002
+      ]
+    },
+    {
+      "index": 6,
+      "label": "walk-right-6",
+      "rect": [
+        627,
+        313,
+        313,
+        314
+      ],
+      "alphaBBox": [
+        90,
+        9,
+        144,
+        293
+      ],
+      "footAnchor": [
+        156.5,
+        302
+      ],
+      "handAnchor": [
+        228.48999999999998,
+        166.42000000000002
+      ]
+    },
+    {
+      "index": 7,
+      "label": "carry-walk-right-1",
+      "rect": [
+        940,
+        313,
+        314,
+        314
+      ],
+      "alphaBBox": [
+        71,
+        12,
+        177,
+        291
+      ],
+      "footAnchor": [
+        157,
+        303
+      ],
+      "handAnchor": [
+        229.22,
+        166.42000000000002
+      ]
+    },
+    {
+      "index": 8,
+      "label": "carry-walk-right-2",
+      "rect": [
+        0,
+        627,
+        313,
+        313
+      ],
+      "alphaBBox": [
+        96,
+        12,
+        152,
+        290
+      ],
+      "footAnchor": [
+        156.5,
+        302
+      ],
+      "handAnchor": [
+        228.48999999999998,
+        165.89000000000001
+      ]
+    },
+    {
+      "index": 9,
+      "label": "carry-walk-right-3",
+      "rect": [
+        313,
+        627,
+        314,
+        313
+      ],
+      "alphaBBox": [
+        99,
+        12,
+        150,
+        290
+      ],
+      "footAnchor": [
+        157,
+        302
+      ],
+      "handAnchor": [
+        229.22,
+        165.89000000000001
+      ]
+    },
+    {
+      "index": 10,
+      "label": "carry-walk-right-4",
+      "rect": [
+        627,
+        627,
+        313,
+        313
+      ],
+      "alphaBBox": [
+        78,
+        12,
+        172,
+        290
+      ],
+      "footAnchor": [
+        156.5,
+        302
+      ],
+      "handAnchor": [
+        228.48999999999998,
+        165.89000000000001
+      ]
+    },
+    {
+      "index": 11,
+      "label": "carry-walk-right-5",
+      "rect": [
+        940,
+        627,
+        314,
+        313
+      ],
+      "alphaBBox": [
+        96,
+        14,
+        151,
+        288
+      ],
+      "footAnchor": [
+        157,
+        302
+      ],
+      "handAnchor": [
+        229.22,
+        165.89000000000001
+      ]
+    },
+    {
+      "index": 12,
+      "label": "carry-walk-right-6",
+      "rect": [
+        0,
+        940,
+        313,
+        314
+      ],
+      "alphaBBox": [
+        112,
+        13,
+        134,
+        291
+      ],
+      "footAnchor": [
+        156.5,
+        304
+      ],
+      "handAnchor": [
+        228.48999999999998,
+        166.42000000000002
+      ]
+    },
+    {
+      "index": 13,
+      "label": "idle-front",
+      "rect": [
+        313,
+        940,
+        314,
+        314
+      ],
+      "alphaBBox": [
+        70,
+        10,
+        177,
+        295
+      ],
+      "footAnchor": [
+        157,
+        305
+      ],
+      "handAnchor": [
+        229.22,
+        166.42000000000002
+      ]
+    },
+    {
+      "index": 14,
+      "label": "idle-back",
+      "rect": [
+        627,
+        940,
+        313,
+        314
+      ],
+      "alphaBBox": [
+        69,
+        13,
+        176,
+        292
+      ],
+      "footAnchor": [
+        156.5,
+        305
+      ],
+      "handAnchor": [
+        228.48999999999998,
+        166.42000000000002
+      ]
+    },
+    {
+      "index": 15,
+      "label": "carry-idle-right",
+      "rect": [
+        940,
+        940,
+        314,
+        314
+      ],
+      "alphaBBox": [
+        110,
+        13,
+        138,
+        291
+      ],
+      "footAnchor": [
+        157,
+        304
+      ],
+      "handAnchor": [
+        229.22,
+        166.42000000000002
+      ]
+    }
+  ],
+  "visualReview": "All 16 full-body cutouts are inside cells with transparent gutters. Strong angular face, wide shoulders, cream hat/apron, burgundy sleeves; coherent distinct six-pose cycles, front/back idle and carrying idle. No text, weapons, tray or floor shadow. Hat and floor anchors differ slightly by frame; bbox foot alignment is recommended."
+}

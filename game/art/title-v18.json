@@ -1,0 +1,46 @@
+{
+  "asset": "title-v18.png",
+  "tool": "built-in image_gen",
+  "source": "generated_images/exec-a3405087-9882-4b9e-9b6c-af9a90626ce2.png",
+  "width": 1672,
+  "height": 941,
+  "styleReferences": [
+    "room-service-lane-v14.jpg",
+    "kitchen-painted-room.jpg",
+    "chef-v15-atlas.png"
+  ],
+  "role": "Title landscape and opening cinematic background",
+  "coordinatesNormalized": {
+    "doorFoot": [
+      0.788,
+      0.658
+    ],
+    "landingCenter": [
+      0.715,
+      0.726
+    ],
+    "bridgeEntry": [
+      0.294,
+      0.866
+    ],
+    "bridgeExit": [
+      0.553,
+      0.746
+    ],
+    "menuSafeRect": [
+      0.07,
+      0.08,
+      0.43,
+      0.61
+    ],
+    "moonCenter": [
+      0.623,
+      0.164
+    ],
+    "bellTower": [
+      0.65,
+      0.25
+    ]
+  },
+  "notes": "Original generated PNG copied unchanged. No image resizing, retouching, or compositing. Runtime layers may add sprites, lantern flicker, mist, cloud movement and HTML title."
+}

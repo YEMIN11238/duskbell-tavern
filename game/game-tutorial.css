@@ -1,0 +1,26 @@
+.tutorial-frame{position:fixed;left:50%;top:50%;width:min(100vw,177.778dvh);height:min(100dvh,56.25vw);transform:translate(-50%,-50%);pointer-events:none;z-index:7;container-type:inline-size;color:#f5dcb0;font:500 clamp(10px,.98cqw,15px)/1.4 "PingFang SC",system-ui,sans-serif;user-select:none}
+.tutorial-guide{position:absolute;left:50%;top:1.7cqw;transform:translateX(-50%);width:34cqw;max-width:440px;min-width:275px;padding:1.05cqw 1.25cqw .8cqw;isolation:isolate;filter:drop-shadow(0 4px 7px #07061055)}
+.tutorial-guide::before,.tutorial-guide::after{content:"";position:absolute;inset:0;z-index:-2;background:#ac795b;clip-path:polygon(8px 0,calc(100% - 8px) 0,100% 8px,100% calc(100% - 8px),calc(100% - 8px) 100%,8px 100%,0 calc(100% - 8px),0 8px)}
+.tutorial-guide::after{inset:1px;z-index:-1;background:linear-gradient(130deg,#462735f5,#15131ff2 76%);clip-path:polygon(7px 0,calc(100% - 7px) 0,100% 7px,100% calc(100% - 7px),calc(100% - 7px) 100%,7px 100%,0 calc(100% - 7px),0 7px)}
+.tutorial-guide-heading{display:flex;align-items:center;gap:.65cqw;margin-bottom:.5cqw}
+.tutorial-guide-mark{color:#eabb75;font-size:1.7em;line-height:1}
+.tutorial-guide-heading>div{flex:1;min-width:0}
+.tutorial-guide-heading small{display:block;color:#bc9782;font-size:.76em;letter-spacing:.12em;margin-bottom:.08cqw}
+.tutorial-guide-heading h2{font:800 clamp(15px,1.65cqw,24px)/1.2 "Songti SC",serif;color:#ffe1a5;letter-spacing:.025em}
+.tutorial-guide-count{color:#aa8b73;font:600 .77em/1.1 system-ui,sans-serif;align-self:flex-start;padding-top:.2cqw;font-variant-numeric:tabular-nums}
+.tutorial-guide p{font:inherit;line-height:1.5;color:#dbc3a3;margin:.25cqw 0 .7cqw}
+.tutorial-guide-bottom{display:flex;align-items:center;justify-content:space-between;gap:.7cqw}
+.tutorial-guide-keys{display:flex;align-items:center;gap:.8cqw;flex-wrap:wrap}
+.tutorial-guide-keys>span{display:flex;align-items:center;gap:.32cqw;color:#bfa589;white-space:nowrap;font-size:.79em}
+.tutorial-guide kbd{font:600 .97em/1.2 "PingFang SC",system-ui,sans-serif;color:#f0d19d;border:1px solid #826049;background:#1a1320;padding:.18cqw .37cqw;box-shadow:0 1px 0 #080611}
+.tutorial-guide button{pointer-events:auto;flex:0 0 auto;border:0;border-bottom:1px solid #705147;background:transparent;color:#a68b78;padding:.14cqw .1cqw;font-size:.75em;line-height:1.4}
+.tutorial-guide button:hover{color:#f2d39f;border-bottom-color:#be9670}
+.tutorial-guide button:focus-visible{outline:1px solid #edc17e;outline-offset:3px}
+.tutorial-guide-track{height:2px;background:#0e0c16;margin-top:.85cqw;overflow:hidden}
+.tutorial-guide-track i{display:block;height:100%;background:#d4a166;transition:width .2s ease}
+.tutorial-complete .tutorial-guide{top:3cqw;border-color:#d2af72}
+.tutorial-complete .tutorial-guide-mark{color:#e9c276}
+.tutorial-complete .tutorial-guide-heading>button{font-size:22px;border:0;padding:0 3px;align-self:flex-start}
+.tutorial-complete .tutorial-guide p{margin-bottom:.2cqw}
+@media(max-width:850px){.tutorial-guide{top:1.2cqw;width:37cqw;min-width:230px;padding:9px 11px 8px}.tutorial-guide-heading{gap:6px;margin-bottom:5px}.tutorial-guide p{margin:3px 0 7px;font-size:10px}.tutorial-guide-heading h2{font-size:16px}.tutorial-guide-heading small{font-size:8px}.tutorial-guide-keys{gap:6px}.tutorial-guide-bottom{gap:6px}.tutorial-guide kbd{padding:2px 4px}.tutorial-guide-track{margin-top:7px}.tutorial-guide button{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.tutorial-guide-track i{transition:none}}

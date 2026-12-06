@@ -1,0 +1,503 @@
+{
+  "asset": "staff-v16-atlas.png",
+  "tool": "built-in image_gen",
+  "source": "generated_images/exec-266931c3-a0c3-4778-a9ee-5f89f2af8760.png",
+  "promptFile": "staff-v16-atlas.prompt.txt",
+  "references": [
+    "chef-v15-atlas.png",
+    "patrons-v15-atlas.png"
+  ],
+  "width": 1254,
+  "height": 1254,
+  "columns": 4,
+  "rows": 4,
+  "cellWidth": 313.5,
+  "cellHeight": 313.5,
+  "alpha": true,
+  "alphaZeroPixels": 1035444,
+  "alphaRange": [
+    0,
+    255
+  ],
+  "alphaBBoxThreshold": 15,
+  "nativeFacing": "right",
+  "anchorNote": "Use the cell horizontal centre as the body anchor; align thresholded alpha bottom to world feet. One fixed character scale from reference frames retains gait and head proportions. Never recenter on alpha width because carrying hands extend right.",
+  "handAnchorNote": "Empty forward-facing palms; approximate runtime plate anchor 0.73 x 0.49. Mirror x with character facing. No food, tray, vessel, floor or cast shadow in source art.",
+  "gaitNote": "Each character has one idle, four distinct ordinary walking poses, one carry idle, and two carry walking poses. Carrying arms stay extended while legs change. The atlas is right-facing only; use horizontal mirroring for left.",
+  "models": [
+    {
+      "id": "emberrunner",
+      "name": "小烬",
+      "kind": "staff-server",
+      "nativeFacing": "right",
+      "height": 139,
+      "referenceFrames": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "hand": [
+        0.73,
+        0.49
+      ],
+      "states": {
+        "idle": {
+          "right": [
+            0
+          ]
+        },
+        "walk": {
+          "right": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "carryIdle": {
+          "right": [
+            5
+          ]
+        },
+        "carryWalk": {
+          "right": [
+            6,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "id": "lanternkeeper",
+      "name": "灯盏",
+      "kind": "staff-bartender",
+      "nativeFacing": "right",
+      "height": 143,
+      "referenceFrames": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "hand": [
+        0.73,
+        0.49
+      ],
+      "states": {
+        "idle": {
+          "right": [
+            8
+          ]
+        },
+        "walk": {
+          "right": [
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "carryIdle": {
+          "right": [
+            13
+          ]
+        },
+        "carryWalk": {
+          "right": [
+            14,
+            15
+          ]
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "label": "server-idle-right",
+      "rect": [
+        0,
+        0,
+        313,
+        313
+      ],
+      "alphaBBox": [
+        83,
+        13,
+        151,
+        293
+      ],
+      "footAnchor": [
+        156.5,
+        306
+      ],
+      "handAnchor": [
+        228.49,
+        153.37
+      ]
+    },
+    {
+      "index": 1,
+      "label": "server-walk-first-contact",
+      "rect": [
+        313,
+        0,
+        314,
+        313
+      ],
+      "alphaBBox": [
+        72,
+        13,
+        173,
+        293
+      ],
+      "footAnchor": [
+        157.0,
+        306
+      ],
+      "handAnchor": [
+        229.22,
+        153.37
+      ]
+    },
+    {
+      "index": 2,
+      "label": "server-walk-first-passing",
+      "rect": [
+        627,
+        0,
+        313,
+        313
+      ],
+      "alphaBBox": [
+        72,
+        13,
+        144,
+        293
+      ],
+      "footAnchor": [
+        156.5,
+        306
+      ],
+      "handAnchor": [
+        228.49,
+        153.37
+      ]
+    },
+    {
+      "index": 3,
+      "label": "server-walk-opposite-contact",
+      "rect": [
+        940,
+        0,
+        314,
+        313
+      ],
+      "alphaBBox": [
+        70,
+        13,
+        184,
+        293
+      ],
+      "footAnchor": [
+        157.0,
+        306
+      ],
+      "handAnchor": [
+        229.22,
+        153.37
+      ]
+    },
+    {
+      "index": 4,
+      "label": "server-walk-opposite-passing",
+      "rect": [
+        0,
+        313,
+        313,
+        314
+      ],
+      "alphaBBox": [
+        63,
+        13,
+        180,
+        291
+      ],
+      "footAnchor": [
+        156.5,
+        304
+      ],
+      "handAnchor": [
+        228.49,
+        153.86
+      ]
+    },
+    {
+      "index": 5,
+      "label": "server-carry-idle-right",
+      "rect": [
+        313,
+        313,
+        314,
+        314
+      ],
+      "alphaBBox": [
+        100,
+        13,
+        146,
+        290
+      ],
+      "footAnchor": [
+        157.0,
+        303
+      ],
+      "handAnchor": [
+        229.22,
+        153.86
+      ]
+    },
+    {
+      "index": 6,
+      "label": "server-carry-first-contact",
+      "rect": [
+        627,
+        313,
+        313,
+        314
+      ],
+      "alphaBBox": [
+        81,
+        13,
+        165,
+        289
+      ],
+      "footAnchor": [
+        156.5,
+        302
+      ],
+      "handAnchor": [
+        228.49,
+        153.86
+      ]
+    },
+    {
+      "index": 7,
+      "label": "server-carry-opposite-contact",
+      "rect": [
+        940,
+        313,
+        314,
+        314
+      ],
+      "alphaBBox": [
+        73,
+        13,
+        180,
+        288
+      ],
+      "footAnchor": [
+        157.0,
+        301
+      ],
+      "handAnchor": [
+        229.22,
+        153.86
+      ]
+    },
+    {
+      "index": 8,
+      "label": "bartender-idle-right",
+      "rect": [
+        0,
+        627,
+        313,
+        313
+      ],
+      "alphaBBox": [
+        93,
+        8,
+        145,
+        297
+      ],
+      "footAnchor": [
+        156.5,
+        305
+      ],
+      "handAnchor": [
+        228.49,
+        153.37
+      ]
+    },
+    {
+      "index": 9,
+      "label": "bartender-walk-first-contact",
+      "rect": [
+        313,
+        627,
+        314,
+        313
+      ],
+      "alphaBBox": [
+        72,
+        8,
+        179,
+        297
+      ],
+      "footAnchor": [
+        157.0,
+        305
+      ],
+      "handAnchor": [
+        229.22,
+        153.37
+      ]
+    },
+    {
+      "index": 10,
+      "label": "bartender-walk-first-passing",
+      "rect": [
+        627,
+        627,
+        313,
+        313
+      ],
+      "alphaBBox": [
+        94,
+        8,
+        140,
+        297
+      ],
+      "footAnchor": [
+        156.5,
+        305
+      ],
+      "handAnchor": [
+        228.49,
+        153.37
+      ]
+    },
+    {
+      "index": 11,
+      "label": "bartender-walk-opposite-contact",
+      "rect": [
+        940,
+        627,
+        314,
+        313
+      ],
+      "alphaBBox": [
+        80,
+        8,
+        163,
+        297
+      ],
+      "footAnchor": [
+        157.0,
+        305
+      ],
+      "handAnchor": [
+        229.22,
+        153.37
+      ]
+    },
+    {
+      "index": 12,
+      "label": "bartender-walk-opposite-passing",
+      "rect": [
+        0,
+        940,
+        313,
+        314
+      ],
+      "alphaBBox": [
+        79,
+        9,
+        155,
+        294
+      ],
+      "footAnchor": [
+        156.5,
+        303
+      ],
+      "handAnchor": [
+        228.49,
+        153.86
+      ]
+    },
+    {
+      "index": 13,
+      "label": "bartender-carry-idle-right",
+      "rect": [
+        313,
+        940,
+        314,
+        314
+      ],
+      "alphaBBox": [
+        103,
+        9,
+        143,
+        294
+      ],
+      "footAnchor": [
+        157.0,
+        303
+      ],
+      "handAnchor": [
+        229.22,
+        153.86
+      ]
+    },
+    {
+      "index": 14,
+      "label": "bartender-carry-first-contact",
+      "rect": [
+        627,
+        940,
+        313,
+        314
+      ],
+      "alphaBBox": [
+        78,
+        9,
+        169,
+        294
+      ],
+      "footAnchor": [
+        156.5,
+        303
+      ],
+      "handAnchor": [
+        228.49,
+        153.86
+      ]
+    },
+    {
+      "index": 15,
+      "label": "bartender-carry-opposite-contact",
+      "rect": [
+        940,
+        940,
+        314,
+        314
+      ],
+      "alphaBBox": [
+        95,
+        9,
+        159,
+        294
+      ],
+      "footAnchor": [
+        157.0,
+        303
+      ],
+      "handAnchor": [
+        229.22,
+        153.86
+      ]
+    }
+  ]
+}

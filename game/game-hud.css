@@ -1,0 +1,197 @@
+.game-hud {
+  --hud-paper: #ffe1a6;
+  --hud-gold: #c49a64;
+  --hud-edge: #ac7659;
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: min(100vw, 177.778vh);
+  width: min(100vw, 177.778dvh);
+  height: min(100vh, 56.25vw);
+  height: min(100dvh, 56.25vw);
+  transform: translate(-50%, -50%);
+  z-index: 6;
+  container-type: inline-size;
+  pointer-events: none;
+  user-select: none;
+  color: var(--hud-paper);
+  font: 500 clamp(10px, 1.08cqw, 16px)/1.35 "PingFang SC", system-ui, sans-serif;
+  text-shadow: 0 1px 2px #100c17;
+}
+.game-hud[hidden], .game-hud [hidden] { display: none !important; }
+.game-hud-left, .game-hud-right {
+  position: absolute;
+  top: 1.55cqw;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.game-hud-left { left: 1.6cqw; width: clamp(180px, 24cqw, 308px); }
+.game-hud-right { right: 1.6cqw; width: clamp(145px, 16.6cqw, 225px); align-items: stretch; gap: .6cqw; }
+.game-hud-plate { position: relative; isolation: isolate; }
+.game-hud-plate::before, .game-hud-plate::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: var(--hud-edge);
+  clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px);
+}
+.game-hud-plate::after {
+  inset: 1px;
+  z-index: -1;
+  background: linear-gradient(125deg, #40222eea, #121320f2 67%);
+  clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0 calc(100% - 7px), 0 7px);
+}
+.game-hud-icon { display: block; width: 1.4em; height: 1.4em; flex: 0 0 auto; color: #e3ba77; }
+.game-hud-money { display: flex; align-items: center; gap: .55cqw; min-width: clamp(115px, 12cqw, 160px); height: 3.9cqw; min-height: 39px; padding: .25cqw 1.15cqw .25cqw .55cqw; }
+.game-hud-money .game-hud-icon { width: clamp(28px, 2.9cqw, 39px); height: clamp(28px, 2.9cqw, 39px); filter: drop-shadow(0 2px 0 #713a2b); }
+.game-hud-coins { color: #ffe9ad; font: 800 clamp(22px, 2.35cqw, 34px)/1.1 "Songti SC", "Noto Serif CJK SC", serif; font-variant-numeric: tabular-nums; letter-spacing: .03em; }
+.game-hud-reputation { display: flex; align-items: center; gap: .65cqw; width: min(100%, 22cqw); padding: .5cqw .7cqw .5cqw .45cqw; margin: .6cqw 0 .4cqw; color: #e8c99e; }
+.game-hud-reputation::before { background: #855246; }
+.game-hud-reputation::after { background: linear-gradient(115deg, #3c2130ed, #15131ff0); }
+.game-hud-rank-badge {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 2.25cqw;
+  height: 2.5cqw;
+  min-width: 26px;
+  min-height: 29px;
+  color: #45222a;
+  background: linear-gradient(135deg, #f4d38d, #b57b49);
+  clip-path: polygon(50% 0, 92% 18%, 88% 73%, 50% 100%, 12% 73%, 8% 18%);
+  font: 900 clamp(17px, 1.5cqw, 23px)/1 "Songti SC", serif;
+  text-shadow: 0 1px 0 #f4d7a8;
+}
+.game-hud-rank-body { flex: 1; min-width: 0; }
+.game-hud-rank-line { display: flex; align-items: baseline; justify-content: space-between; gap: .4cqw; }
+.game-hud-rank-name { color: #f5d49c; font-weight: 750; letter-spacing: .06em; font-size: .98em; }
+.game-hud-reputation-text { color: #e3b982; font-size: .83em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.game-hud-rank-track { height: 4px; margin: .3cqw 0 .15cqw; background: #100d17; box-shadow: 0 1px 0 #b67f4b40; overflow: hidden; }
+.game-hud-rank-fill { height: 100%; width: 0; background: linear-gradient(90deg, #a45b4d, #e4b764); }
+.game-hud-rank-target { display: block; color: #bda28c; font-size: .74em; line-height: 1.1; text-align: right; font-variant-numeric: tabular-nums; }
+.game-hud-accounts { margin: .1cqw 0 .55cqw .3cqw; color: #dfb88e; font-size: .84em; }
+.game-hud-accounts[data-debt="true"] { color: #eda186; }
+.game-hud-objective { display: flex; gap: .5cqw; align-items: flex-start; width: 100%; padding: .45cqw .6cqw .55cqw .5cqw; border-left: 2px solid #b68b60; background: linear-gradient(90deg, #111220e8 74%, #11122000); }
+.game-hud-objective .game-hud-icon { width: 1.2em; height: 1.2em; margin-top: .12em; }
+.game-hud-objective-text { margin: 0; color: #f8deb2; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.game-hud-carry { display: flex; gap: .4cqw; align-items: center; max-width: 100%; margin: .7cqw 0 0 .5cqw; padding: .3cqw .7cqw .3cqw .4cqw; background: linear-gradient(90deg, #251a28de, #251a2800); }
+.game-hud-held-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #ffe1a7; }
+.game-hud-time-panel { padding: .65cqw 1cqw .7cqw; text-align: right; }
+.game-hud-night { display: flex; align-items: center; justify-content: flex-end; gap: .45cqw; color: #e8c58d; letter-spacing: .1em; }
+.game-hud-night .game-hud-icon { width: 1.2em; height: 1.2em; }
+.game-hud-elapsed { display: block; color: #ffe6b4; font: 700 clamp(23px, 2.55cqw, 36px)/1.18 "Songti SC", "Noto Serif CJK SC", serif; font-variant-numeric: tabular-nums; letter-spacing: .045em; margin: .12cqw 0 .38cqw; }
+.game-hud[data-view="lobby"] .game-hud-elapsed { font-size: clamp(18px, 1.9cqw, 28px); margin-top: .45cqw; }
+.game-hud-service-progress { display: flex; justify-content: space-between; align-items: center; gap: .45cqw; color: #f5d7a4; font-size: .93em; white-space: nowrap; }
+.game-hud[data-view="lobby"] .game-hud-service-progress { justify-content: flex-end; }
+.game-hud-waiting { color: #d1b6a1; font-size: .92em; }
+.game-hud-missed { margin-top: .2cqw; color: #e8907e; font-size: .86em; }
+.game-hud-satisfaction { padding: .55cqw .8cqw .65cqw; color: #dec292; }
+.game-hud-satisfaction-line { display: flex; align-items: center; justify-content: space-between; gap: .5cqw; font-size: .86em; }
+.game-hud-satisfaction-line strong { font: 750 1.12em/1.2 "Songti SC", serif; color: #f3d19a; font-variant-numeric: tabular-nums; }
+.game-hud-satisfaction-track { position: relative; height: 5px; margin: .6cqw 0 .38cqw; background: #0b0a14; box-shadow: 0 1px 0 #7a514738; }
+.game-hud-satisfaction-fill { display: block; height: 100%; width: 0; background: linear-gradient(90deg,#98794b,#d6b572); transition: width .25s ease; }
+.game-hud-satisfaction-target { position: absolute; width: 1px; height: 9px; background: #f2d7a0a6; top: -2px; transform: translateX(-50%); }
+.game-hud-satisfaction-detail { display: block; color: #b8a08c; font-size: .69em; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.game-hud-satisfaction[data-grade=low] .game-hud-satisfaction-fill { background: linear-gradient(90deg,#863d47,#d77866); }
+.game-hud-satisfaction[data-grade=low] .game-hud-satisfaction-line strong { color: #eea08c; }
+.game-hud-satisfaction[data-grade=high] .game-hud-satisfaction-fill { background: linear-gradient(90deg,#b18d53,#f0cf85); }
+.game-hud-satisfaction[data-grade=waiting] .game-hud-satisfaction-line strong { color: #bfa58c; font-size: .92em; }
+.game-hud-kitchen-queue { display: grid; gap: .45cqw; }
+.game-hud-cooking { padding: .55cqw .7cqw; }
+.game-hud-cook-line { display: flex; align-items: center; gap: .35cqw; }
+.game-hud-cook-line .game-hud-icon { width: 1.15em; height: 1.15em; }
+.game-hud-cook-name { min-width: 0; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #f7d7a0; }
+.game-hud-cook-remaining { font-size: .94em; font-weight: 600; color: #f8ce82; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.game-hud-cook-track { height: 3px; margin-top: .45cqw; background: #100d16; overflow: hidden; }
+.game-hud-cook-fill { width: 0; height: 100%; background: #e8b65f; }
+.game-hud-cleaning { display: flex; align-items: center; justify-content: flex-end; gap: .35cqw; color: #d4bf9e; padding-right: .35cqw; }
+.game-hud-cleaning .game-hud-icon { width: 1.15em; height: 1.15em; color: #b58b65; }
+.game-hud-fire { display: flex; align-items: center; gap: .45cqw; border-left: 3px solid #d15c43; background: linear-gradient(90deg, #612936ed, #241924e0); padding: .5cqw .7cqw; color: #ffd4a0; }
+.game-hud-fire .game-hud-icon { width: 1.5em; height: 1.5em; animation: hud-fire-breathe 1.8s ease-in-out infinite; }
+.game-hud-fire-text { font-size: 1em; font-weight: 650; }
+.game-hud-dock {
+  position: absolute;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  gap: .45cqw;
+  left: 50%;
+  bottom: 1.6cqw;
+  transform: translateX(-50%);
+  width: min(62cqw, 820px);
+  height: clamp(54px, 5.6cqw, 78px);
+  padding: .35cqw .45cqw;
+  pointer-events: auto;
+  isolation: isolate;
+  filter: drop-shadow(0 4px 0 #09080db3);
+}
+.game-hud-dock::before, .game-hud-dock::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: #a6754e;
+  clip-path: polygon(1.8% 0, 98.2% 0, 100% 18%, 100% 82%, 98.2% 100%, 1.8% 100%, 0 82%, 0 18%);
+}
+.game-hud-dock::after {
+  inset: 1px;
+  z-index: -1;
+  background: linear-gradient(#3a2330ee, #17121ee8 44%, #2c1927f2);
+  clip-path: polygon(1.7% 0, 98.3% 0, 100% 17%, 100% 83%, 98.3% 100%, 1.7% 100%, 0 83%, 0 17%);
+}
+.game-hud-dock-button {
+  appearance: none;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45cqw;
+  min-width: 0;
+  padding: .25cqw .5cqw;
+  color: #ecd0a4;
+  background: linear-gradient(140deg, #6530447d, #27182522);
+  border: 0;
+  border-right: 1px solid #ba8a5840;
+  border-radius: 0;
+  outline-offset: 2px;
+  box-shadow: inset 0 1px 0 #c58b5b26;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+  text-shadow: 0 1px 1px #100b14;
+  transition: background-color 90ms, color 90ms, transform 90ms;
+}
+.game-hud-dock-button:last-child { border-right: 0; }
+.game-hud-dock-button::after { content: ""; position: absolute; inset: auto 17% 1px; height: 2px; background: #dfb268; opacity: 0; }
+.game-hud-dock-button:hover:not(:disabled), .game-hud-dock-button[aria-pressed="true"] { color: #ffedbe; background: linear-gradient(135deg, #874953c2, #4c273e9e); }
+.game-hud-dock-button[aria-pressed="true"]::after { opacity: 1; }
+.game-hud-dock-button:active:not(:disabled) { transform: translateY(1px); }
+.game-hud-dock-button:focus-visible { outline: 2px solid #f1cb87; background-color: #7b4050; }
+.game-hud-dock-button:disabled { opacity: .45; cursor: default; }
+.game-hud-dock-art { flex: 0 0 auto; display: grid; place-items: center; width: 3.2cqw; height: 3.2cqw; max-width: 45px; max-height: 45px; filter: drop-shadow(0 2px 0 #1a111e); }
+.game-hud-dock-art .game-hud-icon { width: 100%; height: 100%; }
+.game-hud-dock-copy { min-width: 0; display: grid; gap: .15cqw; }
+.game-hud-dock-title { color: inherit; font: 800 clamp(15px, 1.4cqw, 21px)/1.15 "Songti SC", "Noto Serif CJK SC", serif; letter-spacing: .12em; white-space: nowrap; }
+.game-hud-dock-detail { color: #c7a991; font-size: clamp(8px, .72cqw, 11px); line-height: 1.1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+@keyframes hud-fire-breathe { 50% { transform: scale(.94, 1.06); filter: brightness(1.18); } }
+@media (max-width: 760px) {
+  .game-hud-dock { width: 73cqw; bottom: 1.2cqw; height: 6.5cqw; min-height: 45px; }
+  .game-hud-dock-art { width: 3.6cqw; height: 3.6cqw; }
+  .game-hud-dock-button { padding-inline: .4cqw; }
+  .game-hud-dock-title { font-size: clamp(12px, 1.65cqw, 16px); }
+  .game-hud-dock-detail { display: none; }
+}
+@media (max-width: 560px) {
+  .game-hud-left { width: 38cqw; min-width: 0; }
+  .game-hud-right { width: 29cqw; min-width: 0; }
+  .game-hud-money { min-width: 0; width: max-content; padding-right: 2cqw; }
+  .game-hud-service-progress { flex-wrap: wrap; justify-content: flex-end; }
+  .game-hud-objective { margin-top: 2px; }
+  .game-hud-time-panel { padding: 1cqw 1.4cqw; }
+  .game-hud-reputation { width: 100%; }
+  .game-hud-rank-target { display: none; }
+  .game-hud-rank-badge { min-width: 21px; min-height: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { .game-hud-dock-button { transition: none; } .game-hud-fire .game-hud-icon { animation: none; } }
